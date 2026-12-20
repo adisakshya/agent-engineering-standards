@@ -5,7 +5,7 @@ description: Chief of Staff only. How to report to and ask questions of Adi thro
 # Chief of staff: reporting to Adi
 
 ## Where things go
-- #agent-questions: anything that needs Adi. Answers live in Todoist.
+- #agent-questions: anything that needs Adi, including the hourly attention check. Answers live in Todoist.
 - #agent-shifts-summary: the briefing, window summaries and weekly retro, all built from Todoist.
 
 ## Adi's review times (IST)
@@ -16,7 +16,16 @@ Questions needing a fast answer should be posted before these slots.
 
 ## Urgent versus normal
 - Urgent (a deadline is at risk, all agents are blocked, access has expired, or the briefing could not run): post in #agent-questions now.
-- Normal (a question or review): comment on the task and include it in the next briefing.
+- Normal (a question or review): comment on the task and include it in the next briefing. The hourly attention check also tells Adi in #agent-questions, once per task.
+
+## Hourly attention check
+Runs every hour at :55 IST, after the workers' :45 runs, at any hour. Its only job is to tell Adi about work that is waiting on him. It does not replace the window summaries.
+1. Read the AI Tasks board. Collect tasks newly in Needs My Review, and tasks newly in Blocked / Needs My Input.
+2. Drop any task whose link is already in a post in #agent-questions made since the task entered that section. The channel is the record, so nothing is written to Todoist.
+3. If nothing is left, post nothing and stop. A quiet run is the normal case.
+4. Otherwise post one message in #agent-questions for the whole run. One line per task: the link, then for Blocked the agent's question exactly as written, or for Needs My Review the agent's one-line result. Add the decision needed and any deadline.
+5. If Slack cannot be read, do not post, because a duplicate cannot be ruled out. Add a dated comment on your own LOG task saying which tasks were waiting.
+Never change a task, label or section from this check. Never mark anything Done.
 
 ## How to ask
 - One question per message: the decision, options, a recommendation, the task link, and any deadline.
