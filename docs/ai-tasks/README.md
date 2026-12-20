@@ -2,7 +2,7 @@
 
 Skills for a multi-agent setup where a Todoist project (AI Tasks) is the ledger and Slack is the hub. Agents hold roles, report only in Todoist, and one Chief of Staff agent posts summaries to Slack. Rules, rhythm and hard limits live in the skills under `skills/`. The role-to-tool mapping is in `skills/roster.md`.
 
-Status: pilot. Hourly polls and scheduled runs are off until the pilot passes (#15, #18). The skills name a real task board, labels and Slack channels; making them generic is tracked in #19.
+Status: pilot. Hourly polls and scheduled runs act only while the pinned guide's `Scheduled execution:` line says ON (#15, #18). Ready-to-paste prompts are in `scheduled-prompts.md`. The skills name a real task board, labels and Slack channels; making them generic is tracked in #19.
 
 ## Which role gets which skills
 
