@@ -78,7 +78,7 @@ Never assign owners, add ready, plan, mark Done, delete or archive. Report statu
 Scheduled run: Chief of Staff attention check.
 1. Open the pinned task "HOW THIS PROJECT WORKS" in the Todoist project AI Tasks. Find the line that starts "Scheduled execution:". If it says OFF, or you cannot read it, stop. Post nothing anywhere.
 2. Use your installed skills first. If one is missing, read skills/<name>/SKILL.md in the repo adisakshya/agent-engineering-standards.
-3. Follow the "Hourly attention check" section of chief-of-staff-reporting exactly. Skip any task already announced in #agent-questions. If nothing new is waiting, post nothing and stop.
+3. Follow the "Hourly attention check" section of chief-of-staff-reporting exactly. Skip any task already announced in #agent-questions since it entered its current section. If nothing new is waiting, post nothing and stop.
 Never change a task, label or section. Never assign owners, add ready, plan, mark Done, delete or archive. Quote status exactly as written.
 ```
 
