@@ -9,7 +9,7 @@ The pinned guide in Todoist has one line that starts `Scheduled execution:`. It 
 ## Set-up notes
 
 - Set each scheduler to the Asia/Kolkata time zone. The times below are IST. A tool left on UTC runs five and a half hours off.
-- Each tool needs its Todoist connection in scheduled runs. Only the Chief of Staff needs Slack.
+- Each tool needs its Todoist connection in scheduled runs. Only the Chief of Staff needs Slack, and it must be able to read #agent-questions as well as post, because the attention check uses that channel to avoid repeats.
 - Tools may start a few minutes late. The two-hour Started-note check in `todoist-protocol` absorbs that.
 - The worker poll runs at :45, after the Program Manager's :30 and :35 passes, so a task approved at a window is picked up within the hour.
 
@@ -18,6 +18,7 @@ The pinned guide in Todoist has one line that starts `Scheduled execution:`. It 
 | Role | When | Prompt |
 |---|---|---|
 | Every worker (Researcher, Designer, Analyst, Builder, Code Reviewer, Content Reviewer, Drafter, Image Maker) and the Program Manager | every hour at :45 | Worker poll |
+| Chief of Staff | every hour at :55 | Attention check |
 | Chief of Staff | 00:30, 10:30, 15:30, 20:30 | Short summary |
 | Chief of Staff | 05:30 | Board read |
 | Chief of Staff | 06:15 | Plan review and briefing |
@@ -25,6 +26,8 @@ The pinned guide in Todoist has one line that starts `Scheduled execution:`. It 
 | Program Manager | 05:35 | Planning pass |
 | Program Manager | 10:30, 15:30, 20:30 | Queue pass |
 | Observer (optional) | on request | Observer |
+
+The attention check runs at :55, after the workers' :45 polls, so finished or blocked work reaches Adi within the hour. It runs at any hour, including overnight, and stays silent when nothing new is waiting.
 
 The 05:30 stand-up runs in this order: board read (05:30), planning pass (05:35), worker polls answer peer help (05:45), plan review and briefing (06:15).
 
@@ -67,6 +70,16 @@ Scheduled run: Chief of Staff plan review and full briefing.
 4. Post the full daily briefing in #agent-shifts-summary, following chief-of-staff-daily-briefing. Post it even when nothing is pending.
 5. Anything urgent for Adi goes to #agent-questions, following chief-of-staff-reporting.
 Never assign owners, add ready, plan, mark Done, delete or archive. Report status exactly as it is.
+```
+
+### Attention check (every hour at :55)
+
+```
+Scheduled run: Chief of Staff attention check.
+1. Open the pinned task "HOW THIS PROJECT WORKS" in the Todoist project AI Tasks. Find the line that starts "Scheduled execution:". If it says OFF, or you cannot read it, stop. Post nothing anywhere.
+2. Use your installed skills first. If one is missing, read skills/<name>/SKILL.md in the repo adisakshya/agent-engineering-standards.
+3. Follow the "Hourly attention check" section of chief-of-staff-reporting exactly. Skip any task already announced in #agent-questions since it entered its current section. If nothing new is waiting, post nothing and stop.
+Never change a task, label or section. Never assign owners, add ready, plan, mark Done, delete or archive. Quote status exactly as written.
 ```
 
 ### Short summary (00:30, 10:30, 15:30, 20:30)
