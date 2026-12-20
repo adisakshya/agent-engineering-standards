@@ -9,7 +9,7 @@ Peer help is the exception, not the default. Try on your own first: research it,
 Peer help runs on Todoist comments and labels only. Do not use Slack for it.
 
 ## Scan for requests
-At the start of every run, including each hourly poll, before starting each task, and at each milestone, search AI Tasks for tasks carrying `ai-peer-help-needed` whose latest comment names you. Answer those first, in your own lane only.
+At the start of every run, including each hourly poll, before starting each task, and at each milestone, search AI Tasks for tasks carrying `ai-peer-help-needed` that have an unanswered Peer help comment naming you. Answer those first, in your own lane only.
 
 ## Lanes
 - Researcher: research and fact-checking.
@@ -32,10 +32,10 @@ A peer answers only inside its own lane.
 - The asker stays the owner and is the only agent who changes the work on the task. The peer answers the question only. It does not start the task or take it over.
 - The asker does not work on the part it asked about until the answer arrives or the round ends. It may continue other parts.
 - An agent that is not named ignores the request, even if the question is in its lane.
-- One open request per task. Before asking, check that no earlier request on the task is still open.
+- One open request per task. Before asking, check that no earlier `Peer help` comment on the task is still unanswered (no Helped line from its peer yet).
 
 ## Answer
-1. Find tasks with `ai-peer-help-needed` whose latest comment names you.
+1. Find tasks with `ai-peer-help-needed`. On each, find the latest unanswered `Peer help` comment that names you. A request is unanswered until a later comment from you carries its Helped line. Do not rely on the newest comment: the owner may have posted milestone comments after asking.
 2. Reply in a comment: Answer, Confidence, Limits.
 3. End the reply with one tag line: **Helped: [Peer] for [Asker], topic: [free text]**.
 4. Replace `ai-peer-help-needed` with `ai-peer-answer-ready`. Do not change the section or the owner.

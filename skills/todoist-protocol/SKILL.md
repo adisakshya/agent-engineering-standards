@@ -19,7 +19,7 @@ Use the native skill installed in your tool first. If it is missing, read the la
 3. Nothing to do: stop. Post no comment.
 4. Between 00:30 and 05:30 take only tasks whose description says "Overnight OK: yes" and that carry Adi's comment "Approved overnight". Without both, wait for 05:30.
 5. Before starting, read the task comments from the last 2 hours. If another agent's Started note is there, do not start. Move the task to Blocked / Needs My Input and say why.
-6. A subtask marked "Runs after: [link]" starts only when that earlier subtask is in Needs My Review with a Review ready comment.
+6. A subtask marked "Runs after: [link]" starts only when that earlier subtask has a Review ready comment and sits in Needs My Review or Done. The comment stays valid after Adi marks it Done. A subtask marked "Runs after: [link] (Done)" starts only when that earlier subtask is Done.
 7. Move the task to In Progress and post a Started comment that names you (see status-comment-format).
 
 A comment is not a lock. This check lowers the chance of two agents on one task. It does not remove it.
