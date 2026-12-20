@@ -4,7 +4,7 @@ Maps each role to a tool and its Todoist agent label. To reassign a role, change
 
 | Role | Tool | Agent label | What it does |
 |---|---|---|---|
-| Chief of Staff | TARS (ChatGPT) | `@chatgpt` | Reads Todoist, reviews plans and `ready` labels, only Slack poster |
+| Chief of Staff | TARS (ChatGPT) | `@tars` | Reads Todoist, reviews plans and `ready` labels, only Slack poster |
 | Program Manager | Gemini | `@gemini` | Plans, splits, routes, adds `ready` |
 | Researcher | Perplexity | `@perplexity` | Research and fact-checking |
 | Designer | Claude | `@claude` | Design, frontend, architecture |
