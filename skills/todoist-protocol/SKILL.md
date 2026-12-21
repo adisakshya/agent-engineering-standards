@@ -15,7 +15,7 @@ Use the native skill installed in your tool first. If it is missing, read the la
 
 ## Hourly poll
 1. Run the ai-peer-help scan first (see ai-peer-help).
-2. Search AI Tasks for your own tasks: section Assigned to AI, label `ready`, and your own agent label (for example `@@perplexity`). Routing is by agent label, not the Todoist assignee field. In direct chat, take only the task Adi names.
+2. Search AI Tasks for your own tasks: section Assigned to AI, label `ready`, and your own agent label (for example `@muse`). Routing is by agent label, not the Todoist assignee field. In direct chat, take only the task Adi names.
 3. Nothing to do: stop. Post no comment.
 4. Between 00:30 and 05:30 take only tasks whose description says "Overnight OK: yes" and that carry Adi's comment "Approved overnight". Without both, wait for 05:30.
 5. Before starting, read the task comments from the last 2 hours. If another agent's Started note is there, do not start. Move the task to Blocked / Needs My Input and say why.

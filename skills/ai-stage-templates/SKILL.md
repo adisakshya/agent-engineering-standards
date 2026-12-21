@@ -24,12 +24,24 @@ PRs from external contributors:
 - No contributor response for 7 days: the Chief of Staff flags it to Adi.
 
 ## Blog post
-1. **Research:** Researcher.
+1. **Research:** Researcher, to the research standard below.
 2. **Draft:** Drafter. SEO and agent-readability (clean structure, schema markup) are part of the draft.
 3. **Review:** Content Reviewer, including a check of the SEO and agent-readability items.
 4. **Images:** Image Maker generates them. Test one post and compare before locking this in.
 5. **Publish as a draft:** Builder puts it in the weblog repo's drafts section.
 6. **Adi reviews** the rendered draft on the site, not the markdown file.
+
+## Research standard
+The Researcher is also the Drafter, so research must stand on its own and be checkable by the Content Reviewer, who is a different agent.
+1. **Scope first.** Restate the question and what a good answer contains in two lines. If the task is ambiguous in a way that changes the answer, move it to Blocked / Needs My Input with one question. Otherwise pick the most likely reading and say which.
+2. **Primary sources.** Prefer the project's own repo, docs, specs and the author's published posts over summaries. Open the source; do not cite from memory. Use at least two independent sources for any claim the post depends on.
+3. **Every claim carries a source.** Give a link, the date you read it and, for a quote, the exact words. Label each claim verified (read in a primary source), reported (secondary source only) or unknown. Never present a reported or unknown claim as fact.
+4. **Look for the opposite.** Search for limits, caveats, newer changes and disagreement before finishing. Say what you looked for and found nothing.
+5. **Check dates and versions.** Note the version or date each fact applies to. Anything that can change, such as limits, prices and defaults, gets today's date.
+6. **Voice and structure notes.** For a blog post, add the author's tone, typical structure and terms from their published posts, with links.
+7. **Deliver in a fixed shape:** a short summary, the verified facts with sources, open questions and what you could not verify. Keep it under about 500 words unless the task says otherwise.
+8. **Do not draft in this stage.** Hand the draft to the Drafter stage. A draft started inside the research task skips the review this standard is built for.
+9. **Cannot verify:** say so. Do not fill the gap. One round of peer help is allowed in the Researcher lane only if another agent holds it; with Muse as both Researcher and Drafter, ask the Content Reviewer instead.
 
 ## Ideas
 Stages in Idea House: Idea, Exploring, Planning, Graduated. There is no Shipped stage. Adi writes the Exploring notes (what the idea is, the direction, the goal) and owns the pipeline for now. An idea moves to Graduated only after a new task exists in a real work stream and links back to it. Agent help for this pipeline is a separate backlog item.
