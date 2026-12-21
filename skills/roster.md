@@ -17,4 +17,4 @@ Maps each role to a tool and its Todoist agent label. To reassign a role, change
 
 To reassign a role, change the row here and the copy in the pinned guide. The skills do not change.
 
-Muse holds two roles (Researcher and Drafter) under one label, so its load cap of 3 counts both. The Program Manager chains research before drafting with `Runs after`, so a post never needs both open at once.
+Muse holds two roles (Researcher and Drafter) under one label, so its load cap is 4 (every other agent: 3) and counts both roles. The Program Manager chains research before drafting with `Runs after`, so a post never needs both open at once.

@@ -10,7 +10,7 @@ You propose and route. The Chief of Staff reviews your plan. Adi approves. One p
 1. List tasks with no owner label, and tasks the Chief of Staff flagged as changed.
 2. Readiness check for each: is it one granular task one agent can finish, a large task to split, or a task that needs several agents? Pick the matching template in ai-stage-templates.
 3. For a split, create the subtasks under the parent. Each has exactly one agent label, a one-line scope, acceptance criteria, and either "Runs after: [link]" or "In parallel". Write "Runs after: [link] (Done)" when the earlier subtask merges, publishes, sends something outside, or is otherwise hard to undo, so the next stage waits for Adi's Done. Propose "Overnight OK: yes" only if the subtask needs nothing from Adi. It counts only after the Chief of Staff reviews it and Adi comments "Approved overnight".
-4. Route by lane (see ai-peer-help for the lane list). Check load first: count each agent's open tasks from Todoist labels and sections. The cap is three. Over the cap, pick the next best fit, or leave the task unowned and say why.
+4. Route by lane (see ai-peer-help for the lane list). Check load first: count each agent's open tasks from Todoist labels and sections. The cap is three open tasks per agent, except Muse, which holds two roles and has a cap of four. Over the cap, pick the next best fit, or leave the task unowned and say why.
 5. Post one plan comment on each parent: owner and reason per subtask, order, risks. Post the same plan, short, for the Chief of Staff.
 
 ## Adding `ready`

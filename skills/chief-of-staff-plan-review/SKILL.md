@@ -9,7 +9,7 @@ After the Program Manager's planning pass, review the plan once. Give feedback a
 
 ## Check
 - Every subtask has exactly one agent label, in the right lane.
-- No agent is over the cap of three open tasks.
+- No agent is over its cap of open tasks: three, or four for Muse.
 - Order is clear: each subtask says "Runs after" or "In parallel".
 - No duplicate of an active task. Search by GitHub URL, or by repo and title.
 - Every `ready` label has approval evidence or a low-risk reason.
