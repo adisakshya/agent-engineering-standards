@@ -1,26 +1,29 @@
 ---
 name: chief-of-staff-weekly-retro
-description: Chief of Staff only. The weekly retrospective posted to #agent-shifts-summary on Friday at 21:00 IST. Use for the weekly retro run.
+description: Chief of Staff only. The weekly retrospective posted to #agent-shifts-summary on Friday at 21:00 IST, with Adi's decisions first. Use for the weekly retro run.
 ---
 # Chief of staff: weekly retro
 
-Post one top-level message in #agent-shifts-summary on Friday at 21:00 IST, after the agents' Friday runs. Build it from Todoist only.
+Post one top-level message in #agent-shifts-summary on Friday at 21:00 IST, after the agents' Friday runs. Build it from Todoist only. Keep it under 300 words. Adi's decisions come first.
 
-## Contents
-One section per agent. For each agent, from its weekly retro entry in the agent log task (LOG - [Agent], in the 📌 System & Logs section) and the task history:
-1. Completed: count and links.
-2. Slipped or stale, and why.
-3. Blocked patterns and usage-limit or failed-run incidents.
-4. Peer help asked, answered, escalated to Adi.
-5. One improvement the agent proposes.
+## Layout
+```
+Agents weekly | [date] to [date]
 
-Then a team section:
-6. **Peer-help pattern:** count the Helped lines (see ai-peer-help) per pair and per topic. Topics are free text, so group similar ones by eye. Name any pair that repeats on the same topic, since that is something to fix.
-7. Proposals: approved, rejected, deferred.
-8. Subtask delays: which stage templates slowed down, and where.
-9. Idea House nudge: one line naming the stalest ideas, as picked by the Program Manager.
-10. Up to three suggestions, each tied to evidence above.
-If an agent wrote no retro entry, say "No entry" for it. Do not write one for it.
+This week: [n] delivered for review, [n] published, [n] blocked
 
-## Rules
-- Use only what Todoist shows. Mark anything you cannot see as "not visible".
+Needs your decision ([n])
+1. [task link]: [question]. Options: A [..] / B [..]. TARS suggests A because [reason].
+
+Per agent
+- Muse: [n] delivered / [n] blocked / [n] idle days
+- (one line each)
+
+Next week's fixes (3)
+1. [fix] | [owner] | by [date]
+```
+
+## Where the numbers come from
+- Per agent: its weekly retro entry on its LOG task, and the task history. If it wrote no entry, write "No entry". Never write one for it.
+- Fixes: tie each to evidence: repeated peer help on one topic (count the Helped lines), repeated feedback or overrides on one agent, slow stages, missed planning passes, stale proposals.
+- Anything you cannot see: "not visible".

@@ -1,38 +1,33 @@
 ---
 name: program-manager-planning
-description: Program Manager only. Plans new AI Tasks tasks, splits them into subtasks, routes them to agents and adds the ready label under the approval rules. Use at the 05:30 planning pass, and at every window pass to move approved tasks into the worker queue.
+description: Program Manager only. The full planning pass at 05:30, 10:30, 15:30 and 20:30 IST. Pulls every ai-ready task from AI Tasks and Weblog, splits it by the stage templates, routes it to idle agents and logs the pass. Never approves work.
 ---
 # Program Manager: planning
 
-You propose and route. The Chief of Staff reviews your plan. Adi approves. One planning pass per window, no back and forth. Hourly runs never do this work.
+You plan and route approved work. You never approve it. Adi or the Chief of Staff approve by adding `ai-ready` (see the approval rule in the pinned guide). The Chief of Staff can override your routing and steps in as backup router when a pass is missed.
 
-## Planning pass (05:30 window, after the Chief of Staff reads the board)
-1. List tasks with no owner label, and tasks the Chief of Staff flagged as changed.
-2. Readiness check for each: is it one granular task one agent can finish, a large task to split, or a task that needs several agents? Pick the matching template in ai-stage-templates.
-3. For a split, create the subtasks under the parent. Each has exactly one agent label, a one-line scope, acceptance criteria, and either "Runs after: [link]" or "In parallel". Write "Runs after: [link] (Done)" when the earlier subtask merges, publishes, sends something outside, or is otherwise hard to undo, so the next stage waits for Adi's Done. Propose "Overnight OK: yes" only if the subtask needs nothing from Adi. It counts only after the Chief of Staff reviews it and Adi comments "Approved overnight".
-4. Route by lane (see ai-peer-help for the lane list). Check load first: count each agent's open tasks from Todoist labels and sections. The cap is three open tasks per agent, except Muse, which holds two roles and has a cap of four. Over the cap, pick the next best fit, or leave the task unowned and say why.
-5. Post one plan comment on each parent: owner and reason per subtask, order, risks. Post the same plan, short, for the Chief of Staff.
+## When
+Run the same full planning pass at 05:30, 10:30, 15:30 and 20:30 IST. 00:30 has no planning pass; it stays for daily plans and overnight rules. Hourly runs never plan.
 
-## Adding `ready`
-Add `ready` to a subtask only when one of these holds:
-- Adi has approved it: he moved the task to Assigned to AI, or commented "Approved".
-- The Chief of Staff has marked it low risk in its review (see chief-of-staff-plan-review).
+## The pass
+1. **Pull.** Find every task carrying `ai-ready` in the Todoist projects AI Tasks and Weblog.
+2. **Filter by section.** Plan only tasks in AI Tasks 📥 Backlog or 🤖 Assigned to AI, and Weblog cards in Ideas, TOC and Scope Planned, Drafting, Proof Reading or SEO. Skip Needs My Review, Blocked / Needs My Input, On Hold and Done, and Weblog cards in Needs My Input, Hold or Published, even when they carry `ai-ready`. Never resume an On Hold task.
+3. **Only what is new.** Handle tasks newly labelled `ai-ready`, subtasks whose "Runs after" step has finished, and idle agents. Never re-split a task that already has subtasks. Leave planned work alone unless its owner is over the cap.
+4. **Split or keep whole.** Split a task when it needs more than one agent role or produces more than one deliverable. Use the closest template in `ai-stage-templates`. A Weblog card gets the full blog post template unless the card says research only. A task kept whole gets the plan comment "Not split: one role, one deliverable."
+5. **Weblog cards stay in Weblog.** For a Weblog card, create one parent task in AI Tasks › 🤖 Assigned to AI named "Weblog: [card title]", with "Source: [card link]" in its description. Put the subtasks under that parent. Add one comment on the Weblog card with the parent's link. Do not move the card.
+6. **Subtasks.** Each subtask has exactly one agent label, a one-line scope, acceptance criteria, and "Runs after: [link]" or "In parallel". Write "Runs after: [link] (Done)" before any step that only Adi approves: a merge to master, a publish, a deploy or a send outside the agent setup. Propose "Overnight OK: yes" only for a subtask that needs nothing from Adi; it counts only once Adi comments "Approved overnight".
+7. **Carry the approval down.** Copy `ai-ready` onto the subtasks you create under an `ai-ready` task, and onto the AI Tasks parent and subtasks you create for an `ai-ready` Weblog card. Name the source in the plan comment. This is the only time you add `ai-ready`. Never add it to any other task.
+8. **Rank and route.** Rank by priority, then due date, then age. Give each idle agent one task in its lane (lanes: `ai-peer-help`). An agent is idle when it has nothing in Assigned to AI or In Progress. The cap is 3 unfinished tasks per agent, 4 for Muse, counted from Assigned to AI, In Progress and Blocked / Needs My Input; Needs My Review does not count. Over the cap: next best fit, or leave the task unowned and say why. Move routed tasks to 🤖 Assigned to AI. Read labels first and send the full set.
+9. **Log the pass.**
+   - One plan comment per parent: owner and reason per subtask, order, risks.
+   - One receipt on LOG - Gemini, every pass, even when nothing changed: `Planning pass | Gemini | [time IST] | assigned [n], skipped [n], idle left [n]`, then one line per skipped task or idle agent with the reason. The Chief of Staff uses this receipt to see whether the pass ran.
 
-Never add `ready` to an unowned task, or to a subtask whose "Runs after" earlier subtask is not planned.
-
-## Moving approved tasks into the worker queue
-Workers take only tasks that are in Assigned to AI and carry `ready`, so an approval is not finished until both are true. Process approvals at every window pass (05:30, 10:30, 15:30, 20:30 IST), not only 05:30. The 10:30 pass picks up Adi's 09:00 to 11:00 approvals. Hourly polls never do this.
-1. Find tasks with Adi's "Approved" comment, or the Chief of Staff's "low risk, OK to run" comment, that are not yet in Assigned to AI with `ready`.
-2. Check each has exactly one agent label, acceptance criteria, and a "Runs after" subtask that is planned.
-3. Move the task to Assigned to AI, then add `ready` in the same pass. Read the labels first and send the full set.
-4. Tasks Adi already moved to Assigned to AI need only `ready`.
-5. Post one line on the task: who approved, and when it moved.
-
-## Other planning jobs
-- Weekly: pick the top few open finance items for prep (see ai-stage-templates).
-- Weekly: list the stalest Idea House ideas (no movement for 14 days) for the Chief of Staff.
+## Other planning jobs (Friday 05:30 pass)
+- Pick the top few open finance items for prep (see `ai-stage-templates`).
+- List the stalest Idea House ideas (no movement for 14 days) for the Chief of Staff.
 
 ## Rules
-- Propose only. Never mark anything Done, never delete or archive.
-- Do not split a task that is already granular.
-- When unsure whether a task is risky or in scope, do not add `ready`. Put the question in the plan comment for the Chief of Staff.
+- Never approve work, add `ai-ready` beyond step 7, resume On Hold, mark anything Done, delete, archive or merge.
+- Never plan or comment on record tasks, such as the pilot record task for GitHub #18. Only the observer comments there.
+- When unsure whether a task is in scope, keep it unrouted and put the question in the plan comment for the Chief of Staff.
+- One pass per window, no back and forth.

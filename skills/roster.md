@@ -4,8 +4,8 @@ Maps each role to a tool and its Todoist agent label. To reassign a role, change
 
 | Role | Tool | Agent label | What it does |
 |---|---|---|---|
-| Chief of Staff | TARS (ChatGPT) | `@tars` | Reads Todoist, reviews plans and `ready` labels, only Slack poster |
-| Program Manager | Gemini | `@gemini` | Plans, splits, routes, adds `ready` |
+| Chief of Staff | TARS (ChatGPT) | `@tars` | Approves work by adding `ai-ready`, reviews routing and load, overrides and backs up the Program Manager, only Slack poster |
+| Program Manager | Gemini | `@gemini` | Plans, splits and routes `ai-ready` work; never approves |
 | Researcher | Muse | `@muse` | Research and fact-checking, to the research standard in `ai-stage-templates` |
 | Designer | Claude | `@claude` | Design, frontend, architecture |
 | Builder | Claude Code | `@claude-code` | Builds on branches, opens PRs, publishes drafts |
