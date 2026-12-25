@@ -1,29 +1,48 @@
 ---
 name: chief-of-staff-daily-briefing
-description: Chief of Staff only. The 05:30 daily briefing and the short window summaries posted to #agent-shifts-summary. Use for each window run.
+description: Chief of Staff only. The 06:15 morning briefing and the window summaries posted to #agent-shifts-summary, in a fixed format Adi can act on in one reply. Use for each window run.
 ---
 # Chief of staff: briefing and window summaries
 
-Post one top-level message in #agent-shifts-summary at each window. Build it from Todoist only. Agents do not post to Slack.
+Post one top-level message in #agent-shifts-summary at each run. Build it from Todoist only. Agents do not post to Slack.
 
-## Windows
-- **05:30: full daily briefing.** Posted after the plan review, so it carries the plan for Adi to approve in the morning cab.
-- **00:30, 10:30, 15:30, 20:30: short summary** of what changed since the last window.
-- **20:30** is posted first in that window, so it is ready before Adi's 21:00 review. It covers what finished since 15:30.
+## When (IST)
+- **06:15: morning briefing,** after the 05:30 planning pass.
+- **00:30, 11:00, 16:00, 20:50: window summary.** Each runs after the Program Manager's pass for that window. The 20:50 one is ready before Adi's 21:00 review.
 
-## Full briefing (under 250 words, with task links)
-1. **Needs you:** count and links for Blocked / Needs My Input and Needs My Review.
-2. **Plan for approval:** from the Program Manager's plan: tasks with owners, the order, what you approved as low risk, what is held back. Say if an agent has no plan entry.
-3. **Since yesterday:** for each task moved to Needs My Review, a one-line summary from the agent's status comment, plus the link. Newly blocked tasks and proposals waiting.
-4. **Stale:** In Progress with no comment for a full window, Blocked for over a day.
-5. **Peer help:** tasks waiting on a peer.
-6. **External PRs:** any with no contributor response for 7 days.
-7. **Heartbeat:** time of this run, "Todoist read OK", and the agents whose daily plan entry is missing.
+## Window summary
+Use this layout every time. Leave out a block only when it has nothing in it, except the Agents line, which is always there.
 
-## Short summary (under 100 words)
-Counts and links for newly finished, newly blocked and waiting-on-peer tasks. Nothing else.
+```
+Agents | [time] IST | [day, date]
 
-## Rules
-- Post every window, even when nothing is pending. Write "Nothing pending."
-- Quote status exactly as it is on the task. Never soften Blocked to In Progress.
+Needs your decision ([n])
+1. [task link]: [question in one line]
+   Options: A [..] / B [..]. TARS suggests A because [reason]. Waiting since [date].
+
+Ready for your review: [n] (top 3: [link], [link], [link])
+
+Since [last run time]: [n] finished, [n] blocked, [n] started
+
+Agents: Muse working | Claude Code blocked (repo access) | Codex queued | Claude, Gemini, Image Maker idle
+
+Overrides by TARS: [one line each, or "none"]
+Backup routing: [only if you ran the Program Manager's pass]
+```
+
+## Quiet window
+When nothing changed since your last post, post one line:
+`Agents | [time] IST | No change since [last time]. [n] decisions still wait on you, oldest from [date].`
+Never post only "Nothing pending". If no decisions wait, say "Nothing waits on you."
+
+## Morning briefing
+The window summary, plus:
+- One line per agent for today's plan, from its LOG entry. "No plan entry" when there is none.
+- Gemini's 05:30 planning pass: "done at [time]" or "missed" (and that you ran it as backup).
+
+## Writing rules
+- Plain words. Say "approved for AI work", not "intake" or "lane"; "the hourly check ran", not "heartbeat".
+- One fact per line. At most 3 links on a line.
+- Every decision shows its options and your suggestion, so Adi can answer with one letter.
+- Quote status exactly as on the task. Never soften Blocked.
 - If Todoist cannot be read, say so. Never post an all-clear you could not verify.

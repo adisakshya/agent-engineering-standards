@@ -1,10 +1,18 @@
 ---
 name: ai-stage-templates
-description: The fixed stage templates for code work, blog posts, ideas and finance on the AI Tasks board. Use when planning or splitting a task, or when working a subtask that belongs to one of these pipelines.
+description: The splitting rule and the stage templates for code work, blog posts, research, short explainers, analysis or design, ideas and finance on the AI Tasks board. Use when planning or splitting a task, or when working a subtask that belongs to one of these pipelines.
 ---
 # Stage templates
 
-One parent task holds the goal. Each stage is a subtask with exactly one owner and one agent label. Nobody hands a task over. The Program Manager picks a template; it does not invent a new pipeline. A stage runs "after" another or "in parallel", and the plan says which.
+One parent task holds the goal. Each stage is a subtask with exactly one owner and one agent label. Nobody hands a task over. A stage runs "after" another or "in parallel", and the plan says which.
+
+## Splitting rule
+- Split a task when it needs more than one agent role or produces more than one deliverable.
+- Use the closest template below. Do not invent a new pipeline; if none fits, use the closest and say what you left out in the plan comment.
+- A Weblog card with `ai-ready` gets the full blog post template, unless the card says research only.
+- A task kept whole gets the plan comment "Not split: one role, one deliverable."
+- Never re-split a task that already has subtasks.
+- Any stage only Adi approves (merge to master, publish, deploy, send outside the agent setup) is written "Runs after: [link] (Done)".
 
 ## Code work
 1. **Design:** Designer.
@@ -31,6 +39,19 @@ PRs from external contributors:
 5. **Publish as a draft:** Builder puts it in the weblog repo's drafts section.
 6. **Adi reviews** the rendered draft on the site, not the markdown file.
 
+## Research only
+1. **Research:** Researcher, to the research standard below.
+2. **Content review:** Content Reviewer checks sources and claims.
+
+## Short explainer
+1. **Research and draft:** Muse, as one subtask. The research standard still applies; the draft cites the research.
+2. **Review:** Content Reviewer.
+3. **Image (optional):** Image Maker, only if the task asks for one.
+
+## Analysis or design
+1. **Analysis or design:** Analyst or Designer, one subtask.
+2. **Adi reviews** the result in Needs My Review.
+
 ## Research standard
 The Researcher is also the Drafter, so research must stand on its own and be checkable by the Content Reviewer, who is a different agent.
 1. **Scope first.** Restate the question and what a good answer contains in two lines. If the task is ambiguous in a way that changes the answer, move it to Blocked / Needs My Input with one question. Otherwise pick the most likely reading and say which.
@@ -40,7 +61,7 @@ The Researcher is also the Drafter, so research must stand on its own and be che
 5. **Check dates and versions.** Note the version or date each fact applies to. Anything that can change, such as limits, prices and defaults, gets today's date.
 6. **Voice and structure notes.** For a blog post, add the author's tone, typical structure and terms from their published posts, with links.
 7. **Deliver in a fixed shape:** a short summary, the verified facts with sources, open questions and what you could not verify. Keep it under about 500 words unless the task says otherwise.
-8. **Do not draft in this stage.** Hand the draft to the Drafter stage. A draft started inside the research task skips the review this standard is built for.
+8. **Do not draft in this stage.** Hand the draft to the Drafter stage. A draft started inside the research task skips the review this standard is built for. The one exception is the Short explainer template, where research and draft are one subtask by design.
 9. **Cannot verify:** say so. Do not fill the gap. One round of peer help is allowed in the Researcher lane only if another agent holds it; with Muse as both Researcher and Drafter, ask the Content Reviewer instead.
 
 ## Ideas

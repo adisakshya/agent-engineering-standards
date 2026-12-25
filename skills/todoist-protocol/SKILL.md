@@ -10,12 +10,12 @@ The pinned task "HOW THIS PROJECT WORKS" is the policy source. If this skill and
 Use the native skill installed in your tool first. If it is missing, read the latest from the repo adisakshya/agent-engineering-standards. Re-check the repo for updates once a week.
 
 ## Rhythm
-- **5-hour windows (IST):** 00:30, 05:30, 10:30, 15:30 and 20:30. The 20:30 window is cut at 00:30. These are for planning, Adi's approval and the Chief of Staff's summary.
-- **Hourly poll (INACTIVE until Adi turns scheduled execution on in the pinned guide):** once an hour every agent runs the steps below. An hourly poll never plans, splits or reassigns anything. That is the Program Manager's job.
+- **5-hour windows (IST):** 00:30, 05:30, 10:30, 15:30 and 20:30. The 20:30 window is cut at 00:30. The Program Manager runs its planning pass at 05:30, 10:30, 15:30 and 20:30. 00:30 is for daily plans and overnight rules.
+- **Hourly poll (runs only while the pinned guide says `Scheduled execution: ON`):** once an hour every agent runs the steps below. An hourly poll never plans, splits or reassigns anything. That is the Program Manager's job, with the Chief of Staff as backup.
 
 ## Hourly poll
 1. Run the ai-peer-help scan first (see ai-peer-help).
-2. Search AI Tasks for your own tasks: section Assigned to AI, label `ready`, and your own agent label (for example `@muse`). Routing is by agent label, not the Todoist assignee field. In direct chat, take only the task Adi names.
+2. Search AI Tasks for your own tasks: section Assigned to AI, label `ai-ready`, and your own agent label (for example `@muse`). Routing is by agent label, not the Todoist assignee field. In direct chat, take only the task Adi names.
 3. Nothing to do: stop. Post no comment.
 4. Between 00:30 and 05:30 take only tasks whose description says "Overnight OK: yes" and that carry Adi's comment "Approved overnight". Without both, wait for 05:30.
 5. Before starting, read the task comments from the last 2 hours. If another agent's Started note is there, do not start. Move the task to Blocked / Needs My Input and say why.
@@ -28,13 +28,15 @@ A comment is not a lock. This check lowers the chance of two agents on one task.
 - Always set project and section when creating a task. Read back project, section and labels to verify.
 - Labels are replaced on update. Read the existing set, merge, send the full set.
 - Never delete, archive or mark Done anything. Finished work goes to Needs My Review. Only Adi marks Done.
-- Never add `ready`. Only the Program Manager does, under the rules in program-manager-planning.
-- New work you find goes to Backlog with `proposed-by-ai`, p4, no `ready`, using the proposal template in the guide.
+- Never add `ai-ready`. Only Adi and the Chief of Staff approve work by adding it; the Program Manager only copies it onto subtasks it creates (see program-manager-planning).
+- `ai-ready` on a task in Needs My Review, Blocked / Needs My Input, On Hold or Done does not make it executable.
+- New work you find goes to Backlog with `proposed-by-ai`, p4, no `ai-ready`, using the proposal template in the guide.
+- Never plan, work or comment on record tasks, such as the pilot record task for GitHub #18. Only the observer comments there.
 - Filter agent labels with a doubled @, for example `@@codex`.
 
 ## Sections
-- Backlog: not authorised yet.
-- Assigned to AI: authorised, waiting for its owner.
+- Backlog: not routed yet. A task here with `ai-ready` is approved and waits for the Program Manager's next pass.
+- Assigned to AI: routed, waiting for its owner.
 - In Progress: owner is working, or waiting on a peer.
 - Needs My Review: finished, verified, waiting for Adi.
 - Blocked / Needs My Input: cannot continue without Adi.
