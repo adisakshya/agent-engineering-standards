@@ -26,7 +26,7 @@ Slot B | any 30 min between 13:00 and 14:00 | 30 min | flexible
 - Flexible slot: propose a time inside it and ask Adi to confirm it or give another.
 - A slot of 15 minutes or less is for quick items only: answer a question, approve a step. Put reviews in longer slots.
 - Weekends use the weekend slots in your standing instructions. If the list says weekend slots are provisional, use them as written.
-- The standing Saturday finance hold is separate and follows `chief-of-staff-reporting`.
+- The weekly finance hold is separate and follows `chief-of-staff-reporting`.
 
 ## When to propose
 Count the tasks in the AI Tasks project that wait on Adi: those in Needs My Review and those in Blocked / Needs My Input. Leave out tasks already on a block that is proposed or booked for today.

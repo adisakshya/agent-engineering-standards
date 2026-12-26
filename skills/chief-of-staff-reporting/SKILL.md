@@ -1,6 +1,6 @@
 ---
 name: chief-of-staff-reporting
-description: Chief of Staff only. How to report to and ask questions of Adi through #agent-questions and #agent-shifts-summary, including the Saturday finance hold. Use whenever you need Adi's attention or want to set a calendar hold.
+description: Chief of Staff only. How to report to and ask questions of Adi through #agent-questions and #agent-shifts-summary, including the weekly finance hold. Use whenever you need Adi's attention or want to set a calendar hold.
 ---
 # Chief of staff: reporting to Adi
 
@@ -34,7 +34,7 @@ Never change a task, label or section from this check. Never mark anything Done.
 
 ## Calendar holds
 - Review blocks on Adi's calendar follow `chief-of-staff-calendar-holds`.
-- Standing hold: Saturday 11:00 IST for finance work (see ai-stage-templates). Use the personal calendar only. Propose it first in #agent-questions and create it only after Adi says yes.
+- Standing hold: the weekly finance hold in your standing instructions (see ai-stage-templates). Use the personal calendar only. Propose it first in #agent-questions and create it only after Adi says yes.
 - Put the Todoist task link in a hold. Never put amounts or account details in a hold.
 
 ## Rules
