@@ -10,7 +10,7 @@ Status: pilot. Hourly polls and scheduled runs act only while the pinned guide's
 |---|---|
 | Every role | `todoist-protocol`, `status-comment-format`, `ai-peer-help`, `ai-stage-templates` |
 | Program Manager | the four above, plus `program-manager-planning` |
-| Chief of Staff | the four above, plus `chief-of-staff-plan-review`, `chief-of-staff-daily-briefing`, `chief-of-staff-weekly-retro`, `chief-of-staff-reporting` |
+| Chief of Staff | the four above, plus `chief-of-staff-plan-review`, `chief-of-staff-daily-briefing`, `chief-of-staff-weekly-retro`, `chief-of-staff-reporting`, `chief-of-staff-calendar-holds` |
 
 Roles without a plan or review job (Researcher, Designer, Builder, Analyst, Code Reviewer, Content Reviewer, Drafter, Image Maker) take only the four shared skills.
 

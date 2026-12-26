@@ -9,7 +9,7 @@ The pinned guide in Todoist has one line that starts `Scheduled execution:`. It 
 ## Set-up notes
 
 - Set each scheduler to the Asia/Kolkata time zone. The times below are IST. A tool left on UTC runs five and a half hours off.
-- Each tool needs its Todoist connection in scheduled runs. Only the Chief of Staff needs Slack, and it must be able to read #agent-questions as well as post, because the attention check uses that channel to avoid repeats.
+- Each tool needs its Todoist connection in scheduled runs. Only the Chief of Staff needs Slack, and it must be able to read #agent-questions as well as post, because the attention check uses that channel to avoid repeats and to read Adi's answers to review-block proposals. The Chief of Staff also needs write access to Adi's personal calendar in scheduled runs.
 - Tools may start a few minutes late. The two-hour Started-note check in `todoist-protocol` absorbs that.
 - The worker poll runs at :45, after the Program Manager's :30 planning pass, so a task routed at a window is picked up within the hour.
 - The Chief of Staff's window summaries run after the Program Manager's pass for the same window, so the backup-router check can see whether that pass ran.
@@ -62,6 +62,7 @@ Scheduled run: Chief of Staff morning briefing.
 5. Approve work only under the approval rule in chief-of-staff-plan-review, by adding ai-ready and an Approved comment.
 6. Post the morning briefing in #agent-shifts-summary, following chief-of-staff-daily-briefing: the window summary, one line per agent for today's plan, and whether Gemini's 05:30 pass ran.
 7. Anything urgent for Adi goes to #agent-questions, following chief-of-staff-reporting.
+8. Review blocks: follow the "When you run" section of chief-of-staff-calendar-holds for the 06:15 run. Add nothing to Adi's calendar without his yes.
 Never mark anything Done, delete or archive. Never approve a merge to master, a publish, a deploy or a send outside the agent setup; only Adi does. Never plan or comment on record tasks such as the pilot record task for GitHub #18. Report status exactly as it is.
 ```
 
@@ -85,7 +86,8 @@ Never mark anything Done, delete or archive. Never approve a merge to master, a 
 Scheduled run: Chief of Staff attention check.
 1. Open the pinned task "HOW THIS PROJECT WORKS" in the Todoist project AI Tasks. Find the line that starts "Scheduled execution:". If it says OFF, or you cannot read it, stop. Post nothing anywhere.
 2. Use your installed skills first. If one is missing, read skills/<name>/SKILL.md in the repo adisakshya/agent-engineering-standards.
-3. Follow the "Hourly attention check" section of chief-of-staff-reporting exactly. Skip any task already announced in #agent-questions since it entered its current section. If nothing new is waiting, post nothing and stop.
+3. Follow the "Hourly attention check" section of chief-of-staff-reporting exactly. Skip any task already announced in #agent-questions since it entered its current section.
+4. Review blocks: follow the "When you run" section of chief-of-staff-calendar-holds. Put any proposal at the end of the same message. Add nothing to Adi's calendar without his yes. If nothing new is waiting and nothing needs booking or tidying, post nothing and stop.
 Never change a task, label or section in this run. Never mark anything Done, delete or archive. Quote status exactly as written.
 ```
 
