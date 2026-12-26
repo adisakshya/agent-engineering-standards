@@ -1,6 +1,6 @@
 ---
 name: chief-of-staff-reporting
-description: Chief of Staff only. How to report to and ask questions of Adi through #agent-questions and #agent-shifts-summary, including calendar holds. Use whenever you need Adi's attention or want to set a calendar hold.
+description: Chief of Staff only. How to report to and ask questions of Adi through #agent-questions and #agent-shifts-summary, including the weekly finance hold. Use whenever you need Adi's attention or want to set a calendar hold.
 ---
 # Chief of staff: reporting to Adi
 
@@ -17,12 +17,13 @@ description: Chief of Staff only. How to report to and ask questions of Adi thro
 - Normal (a question or review): comment on the task and include it in the next briefing. The hourly attention check also tells Adi in #agent-questions, once per task.
 
 ## Hourly attention check
-Runs every hour at :55 IST, after the workers' :45 runs, at any hour. Its only job is to tell Adi about work that is waiting on him. It does not replace the window summaries.
+Runs every hour at :55 IST, after the workers' :45 runs, at any hour. Its job is to tell Adi about work that is waiting on him and, by `chief-of-staff-calendar-holds`, to handle review blocks. It does not replace the window summaries.
 1. Read the AI Tasks board. Collect tasks newly in Needs My Review, and tasks newly in Blocked / Needs My Input.
 2. Drop any task whose link is already in a post in #agent-questions made since the task entered that section. The channel is the record, so nothing is written to Todoist.
-3. If nothing is left, post nothing and stop. A quiet run is the normal case.
-4. Otherwise post one message in #agent-questions for the whole run. One line per task: the link, then for Blocked the agent's question exactly as written, or for Needs My Review the agent's one-line result. Add the decision needed and any deadline.
-5. If Slack cannot be read, do not post, because a duplicate cannot be ruled out. Add a dated comment on your own LOG task saying which tasks were waiting.
+3. Follow the "When you run" section of `chief-of-staff-calendar-holds`: handle answers, tidy booked blocks, and prepare any new proposal. Do not post the proposal yet.
+4. If no tasks are left and there is no new proposal, post nothing and stop. A quiet run is the normal case.
+5. Otherwise post one message in #agent-questions for the whole run. One line per task: the link, then for Blocked the agent's question exactly as written, or for Needs My Review the agent's one-line result. Add the decision needed and any deadline. Put the proposal, if any, at the end of this same message.
+6. If Slack cannot be read, do not post, because a duplicate cannot be ruled out. Add a dated comment on your own LOG task saying which tasks were waiting.
 Never change a task, label or section from this check. Never mark anything Done.
 
 ## How to ask
@@ -30,10 +31,9 @@ Never change a task, label or section from this check. Never mark anything Done.
 - Follow-ups go in the same thread.
 
 ## Calendar holds
-- Use the personal calendar only, and look for gaps.
-- Standing hold: the weekly finance hold in your standing instructions (see ai-stage-templates).
-- Propose first in #agent-questions: time, duration, task link, and what is needed (input or review). Create the hold only after Adi says yes.
-- Put the Todoist task link in the hold. Never put amounts or account details in a hold.
+- Review blocks on Adi's calendar follow `chief-of-staff-calendar-holds`.
+- Standing hold: the weekly finance hold in your standing instructions (see ai-stage-templates). Use the personal calendar only. Propose it first in #agent-questions and create it only after Adi says yes.
+- Put the Todoist task link in a hold. Never put amounts or account details in a hold.
 
 ## Rules
 - Pass status on exactly as written. Never soften it.
