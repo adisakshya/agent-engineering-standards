@@ -8,11 +8,9 @@ description: Chief of Staff only. How to report to and ask questions of Adi thro
 - #agent-questions: anything that needs Adi, including the hourly attention check. Answers live in Todoist.
 - #agent-shifts-summary: the briefing, window summaries and weekly retro, all built from Todoist.
 
-## Adi's review times (IST)
-- 09:00 to 11:00: approve the plan from the morning briefing.
-- 21:00 to 22:00: review finished work.
-- 23:30 to 00:00: quick answers to anything in Blocked.
-Questions needing a fast answer should be posted before these slots.
+## When Adi reviews
+- Adi reviews during the review slots listed in your standing instructions. The slots are not kept in this repository.
+- Questions needing a fast answer should be posted before his next slot.
 
 ## Urgent versus normal
 - Urgent (a deadline is at risk, all agents are blocked, access has expired, or the briefing could not run): post in #agent-questions now.
@@ -33,7 +31,7 @@ Never change a task, label or section from this check. Never mark anything Done.
 
 ## Calendar holds
 - Use the personal calendar only, and look for gaps.
-- Standing hold: Saturday 11:00 IST for finance work (see ai-stage-templates).
+- Standing hold: the weekly finance hold in your standing instructions (see ai-stage-templates).
 - Propose first in #agent-questions: time, duration, task link, and what is needed (input or review). Create the hold only after Adi says yes.
 - Put the Todoist task link in the hold. Never put amounts or account details in a hold.
 

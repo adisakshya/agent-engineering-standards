@@ -70,4 +70,4 @@ Stages in Idea House: Idea, Exploring, Planning, Graduated. There is no Shipped 
 ## Finance
 - Hard rule: agents never see amounts or account figures. They prepare structure only: options, checklists and questions.
 - The Program Manager picks the top few open finance items each week. The Analyst prepares each one so it needs only Adi's decision.
-- Adi does the hands-on work on Saturday at 11:00 IST. The Chief of Staff holds the slot (see chief-of-staff-reporting). Quick decisions can happen on a cab ride.
+- Adi does the hands-on work in the weekly finance hold listed in the Chief of Staff's standing instructions. The Chief of Staff holds the slot (see chief-of-staff-reporting). Quick decisions can happen in a short review slot.
