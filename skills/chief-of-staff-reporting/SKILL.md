@@ -8,11 +8,9 @@ description: Chief of Staff only. How to report to and ask questions of Adi thro
 - #agent-questions: anything that needs Adi, including the hourly attention check. Answers live in Todoist.
 - #agent-shifts-summary: the briefing, window summaries and weekly retro, all built from Todoist.
 
-## Adi's review times (IST)
-- 09:00 to 11:00: approve the plan from the morning briefing.
-- 21:00 to 22:00: review finished work.
-- 23:30 to 00:00: quick answers to anything in Blocked.
-Questions needing a fast answer should be posted before these slots.
+## When Adi reviews
+- Adi reviews during the review slots listed in your standing instructions. The slots are not kept in this repository.
+- Questions needing a fast answer should be posted before his next slot.
 
 ## Urgent versus normal
 - Urgent (a deadline is at risk, all agents are blocked, access has expired, or the briefing could not run): post in #agent-questions now.
