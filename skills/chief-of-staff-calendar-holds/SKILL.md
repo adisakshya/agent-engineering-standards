@@ -43,7 +43,7 @@ Then pick slots:
 ## When you run
 - **06:15 morning briefing:** propose the day's blocks in one message. You may propose several slots at once.
 - **Every hourly attention check (:55):** first handle answers to open proposals, then tidy booked blocks, then propose a block for any new work that meets the rule above. Something that gets blocked or lands in review mid-day is proposed here.
-- Post at most one message in #agent-questions per run. When the attention check also has tasks to report, put the proposal at the end of that same message.
+- Prepare the proposal before anything is posted. Post at most one new message in #agent-questions per run. When the attention check also has tasks to report, put the proposal at the end of that same message. Replies inside earlier proposal threads are not new messages.
 
 ## How to propose
 Post in #agent-questions:
@@ -80,7 +80,7 @@ If adding fails, try once more. If it fails again, reply that it is not on his c
 ## Keep blocks current
 In every attention check, look at each booked block for today that has not started:
 - **All its tasks have left Needs My Review and Blocked / Needs My Input:** delete the event and reply in its proposal thread: `Cancelled [slot] block: nothing left to review.`
-- **Some have left:** update the title count and notes. Trim the block to 15 minutes if one task is left. Reply in the thread with the new time.
+- **Some have left:** update the title count and notes. If one task is left and the block is longer than 15 minutes, trim it to 15 minutes. Never make a block longer. Reply in the thread with the new time.
 - **A new task arrives:** do not add it to a booked block. Propose it on its own.
 Never move a booked block to another time without Adi's yes.
 
