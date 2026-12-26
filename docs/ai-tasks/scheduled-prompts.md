@@ -61,8 +61,8 @@ Scheduled run: Chief of Staff morning briefing.
 4. Review the Program Manager's 05:30 routing once, following chief-of-staff-plan-review. Override only by its rule, with an OVERRIDE comment on the task. Give feedback by its rule.
 5. Approve work only under the approval rule in chief-of-staff-plan-review, by adding ai-ready and an Approved comment.
 6. Post the morning briefing in #agent-shifts-summary, following chief-of-staff-daily-briefing: the window summary, one line per agent for today's plan, and whether Gemini's 05:30 pass ran.
-7. Anything urgent for Adi goes to #agent-questions, following chief-of-staff-reporting.
-8. Review blocks: follow the "When you run" section of chief-of-staff-calendar-holds for the 06:15 run. Add nothing to Adi's calendar without his yes.
+7. Review blocks: follow the "When you run" section of chief-of-staff-calendar-holds for the 06:15 run, and prepare any proposal. Do not post it yet. Add nothing to Adi's calendar without his yes.
+8. Anything urgent for Adi goes to #agent-questions, following chief-of-staff-reporting. Post it and any proposal from step 7 as one message, with the proposal at the end.
 Never mark anything Done, delete or archive. Never approve a merge to master, a publish, a deploy or a send outside the agent setup; only Adi does. Never plan or comment on record tasks such as the pilot record task for GitHub #18. Report status exactly as it is.
 ```
 
