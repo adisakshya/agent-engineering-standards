@@ -8,7 +8,7 @@ Post one top-level message in #agent-shifts-summary at each run. Build it from T
 
 ## When (IST)
 - **06:15: morning briefing,** after the 05:30 planning pass.
-- **00:30, 11:00, 16:00, 20:50: window summary.** Each runs after the Program Manager's pass for that window. The 20:50 one is ready before Adi's 21:00 review.
+- **00:30, 11:00, 16:00, 20:50: window summary.** Each runs after the Program Manager's pass for that window. The 20:50 one is ready before Adi's evening review slot.
 
 ## Window summary
 Use this layout every time. Leave out a block only when it has nothing in it, except the Agents line, which is always there.
