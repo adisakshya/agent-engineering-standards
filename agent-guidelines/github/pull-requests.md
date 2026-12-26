@@ -35,4 +35,4 @@ Directives for PR structure, size, and — most importantly — mandatory issue 
 ## Validation Reporting
 
 - Describe what was actually run and its result.
-- Use the exact Summary/Validation/Notes format defined in `../pr-completion-comments.md` for the PR description/completion comment.
+- Use the exact Summary / Test Plan / Review Notes format defined in `../pr-completion-comments.md` for the PR description/completion comment.
