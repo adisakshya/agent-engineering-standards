@@ -3,6 +3,7 @@ This file is the always-loaded entry point for Claude Code in this repository. I
 ## 1. Agent Conduct
 
 - Read existing files, patterns, and conventions before changing anything.
+- Before implementing an issue or resuming work, check for existing branches, PRs and checkpoints. Read agent-guidelines/existing-work-reconciliation.md.
 - Plan proportional to complexity: no upfront plan for trivial changes; a brief plan for multi-file or architecturally significant ones.
 - Touch only what the task requires.
 - Run relevant checks (build/test/lint/type-check) before declaring a task done. Never claim a check passed without having run it.
