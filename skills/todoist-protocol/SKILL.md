@@ -18,6 +18,8 @@ Version: routing-v6 (GH #32). The run loop below applies only while the pinned g
 - **Queue:** the Program Manager may give you up to 5 unfinished tasks (Assigned to AI, In Progress and Blocked together). You still work them one at a time.
 
 ## Hourly poll
+This loop is for scheduled runs only. In direct chat, take only the task Adi names: run the checks in steps 5 and 6 on it, work it (steps 8 to 10), and stop. Do not resume or start any other task in that chat, and do not go round the loop.
+
 Note the time the run started. That is the start of your run budget (see "Run budget").
 
 **Start of run (once):**
@@ -26,7 +28,7 @@ Note the time the run started. That is the start of your run budget (see "Run bu
 3. Resume first, best first by priority. Your tasks to resume are those In Progress with an Interrupted checkpoint, with `ai-peer-answer-ready`, or with a Started or Working note older than 50 minutes and nothing after it. Each one must pass the checks in step 5 before you resume it, exactly as a new task would, including the overnight rule. One that fails stays In Progress with its checkpoint; do not work it, and look at the next. For one that passes, check the real state first (branch, commits, PR, document) against the checkpoint, then work it from step 9. When none is left to resume, go to step 4.
 
 **Pick the next task (repeat from here):**
-4. Search AI Tasks for your own tasks: section Assigned to AI, label `ai-ready`, and your own agent label (for example `@muse`). Routing is by agent label, not the Todoist assignee field. In direct chat, take only the task Adi names, and only that task. Take the best by priority, then due date, then age, among tasks that pass steps 5 and 6. Skip a task that fails them and look at the next one. A skipped task stays where it is.
+4. Search AI Tasks for your own tasks: section Assigned to AI, label `ai-ready`, and your own agent label (for example `@muse`). Routing is by agent label, not the Todoist assignee field. Take the best by priority, then due date, then age, among tasks that pass steps 5 and 6. Skip a task that fails them and look at the next one. A skipped task stays where it is.
 5. **Checks for each task:**
    - Approval and scope: `ai-ready` is on it and its scope is clear (see the pinned guide, P0.2).
    - Between 00:30 and 05:30 take only tasks whose description says "Overnight OK: yes" and that carry Adi's comment "Approved overnight". This holds for every task, the second and later ones too. Without both, leave it for 05:30.
