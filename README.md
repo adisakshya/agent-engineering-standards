@@ -20,6 +20,7 @@ This split means guideline content lives in exactly one place. The templates ref
 ```
 agent-engineering-standards/
 ├── README.md
+├── CONTRIBUTING.md
 ├── LICENSE
 ├── agent-guidelines/
 │   ├── agent-conduct.md
@@ -40,3 +41,7 @@ agent-engineering-standards/
 ```
 
 Repository adoption instructions (how to bring these standards into a consumer repository) will be provided separately.
+
+## Contributing
+
+Rules for writing and changing standards are in [CONTRIBUTING.md](CONTRIBUTING.md).
