@@ -21,7 +21,7 @@ Never add `ai-ready` to a task in Needs My Review, Blocked / Needs My Input, On 
 Check the Program Manager's latest pass once. Comment once, no back and forth.
 - Every subtask has exactly one agent label, in the right lane.
 - No worker is over its cap: 5 unfinished work items for every worker, counted from Assigned to AI, In Progress and Blocked / Needs My Input, as defined in `program-manager-planning` ("Load and cap"). Needs My Review, On Hold, parents and records do not count.
-- The receipt's check holds. Every approved item has one disposition, the counts add up, and no runnable item sits unowned while a worker in its role has free capacity. Check this once against the live board, not against the receipt's own claims. A runnable item left unowned with free capacity, or an all-clear with work left behind, is a routing error: fix it by override.
+- The receipt's check holds. Every approved item has one disposition, the counts add up, and no runnable item sits in Backlog while a worker in its role has free capacity. Check this once against the live board, not against the receipt's own claims. A runnable item left in Backlog with free capacity, or an all-clear with work left behind, is a routing error: fix it by override.
 - Order is clear: each subtask says "Runs after" or "In parallel", with "(Done)" before any step only Adi approves.
 - A split follows the splitting rule in `ai-stage-templates`, or the task has a "Not split" comment.
 - No duplicate of an active task. Search by GitHub URL, or by repo and title.
