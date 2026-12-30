@@ -17,7 +17,7 @@ Each pass belongs to one window, named by its date and planning time in IST, for
 Before step 1, read the newest comments on LOG - Gemini for this window key:
 - **A completed receipt for this window is there** (from either of you): route and split nothing. Add one line, `Planning pass | [you] | [time IST] | window [key] | already completed by [agent] at [time], routed 0`, and stop. Do the Friday jobs if they are due. Do not top up queues: the next window's pass will.
 - **A start marker from the other agent is there, under 30 minutes old, with no receipt after it:** that pass may still be running. Route nothing. Add `Planning pass | [you] | [time IST] | window [key] | in progress by [agent], not run` and stop.
-- **A start marker with no receipt, 30 minutes old or more:** that pass was interrupted. Run your pass in full. Every pass reads the live board, so what the interrupted pass routed shows as `already owned`; never rely on its partial notes.
+- **A start marker with no receipt, 30 minutes old or more, or a receipt marked `interrupted`:** that pass did not finish. Run your pass in full. Every pass reads the live board, so what the interrupted pass routed shows as `already owned`; never rely on its partial notes.
 - **Nothing for this window:** post the start marker `Planning pass started | [you] | [time IST] | window [key]`, then read LOG - Gemini again. If the other agent's start marker for the same key is older than yours and has no receipt, stop and add `window [key] | yielded to [agent]`. Otherwise run the pass.
 
 A comment is not a lock. Two passes that start within the same minute can still both route before either sees the other. Step 10 re-reads each item before routing it to keep that rare; it is an accepted risk until an atomic claim exists (see the pinned guide, P0.4).
@@ -29,7 +29,7 @@ A comment is not a lock. Two passes that start within the same minute can still 
 - An owner over the cap keeps everything it has. Route nothing new to it, and never take work away from it to get under the cap.
 
 ## The pass
-1. **Pull everything.** List every task carrying `ai-ready` in the Todoist projects AI Tasks and Weblog. Page through every result until the tool reports no more. Count what you read; the count goes on the receipt.
+1. **Pull everything.** List every task carrying `ai-ready` in the Todoist projects AI Tasks and Weblog. Page through every result until the tool reports no more. Count what you read; the count goes on the receipt. Subtasks and parents you create later in this pass (steps 5 and 6) are counted separately as `created`.
 2. **Drop what is not plannable.** Not plannable: AI Tasks tasks outside 📥 Backlog and 🤖 Assigned to AI; Weblog cards outside Ideas, TOC and Scope Planned, Drafting, Proof Reading or SEO; record tasks such as the pilot record task for GitHub #18; LOG tasks and the pinned guide. Never resume an On Hold task.
 3. **Merge duplicates.** Treat a Weblog card and its "Weblog: [card title]" parent in AI Tasks as one piece of work. Treat a parent and its subtasks as one piece of work: the subtasks are what runs, the parent is not. Two tasks are duplicates only when they point to the same GitHub issue or PR and ask for the same stage and deliverable (for example two build tasks for one PR). Route only the one that already has an owner or, if neither has, the older one, and name the other in the receipt. Different stages for the same issue or PR, such as a build and its code review, are separate work and are never merged.
 4. **Classify each executable item by what it asks for, not by its title or current label.** Read the full description, its approval comment and the latest status comment. Decide the role from the work asked for:
@@ -55,12 +55,12 @@ A comment is not a lock. Two passes that start within the same minute can still 
     - `no access`: no worker in the role has the access. Name the access.
     - `no capacity`: every worker in the role is at the cap. Name them and their counts.
     - `unclear scope`: the description does not say what to do. Put the question in the plan comment for the Chief of Staff.
-    - `not plannable`: dropped at step 2 or merged at step 3.
-12. **Check the pass before you log it.** Read the board again after routing. The pass fails its check if any item has none of the dispositions above, if any item is runnable and unowned while a worker in its role has free capacity, or if your counts do not add up to the number you read at step 1. Fix a failed check before logging: route the item, or record the exact evidence that keeps it back. If you cannot fix it, log `check: fail` with the item and the reason. Never log an all-clear you have not checked.
+    - `not plannable`: dropped at step 2, merged at step 3, or a parent you split at step 5 (its subtasks get their own reasons).
+12. **Check the pass before you log it.** Read the board again after routing. The pass fails its check if any item has none of the dispositions above, if any item is runnable and unowned while a worker in its role has free capacity, or if your dispositions do not add up to the number you read at step 1 plus the number you created. Fix a failed check before logging: route the item, or record the exact evidence that keeps it back. If you cannot fix it, log `check: fail` with the item and the reason. Never log an all-clear you have not checked.
 13. **Log the pass.**
     - One plan comment per parent you split or routed: owner and reason per subtask, order, risks.
     - One receipt on LOG - Gemini, every pass:
-      `Planning pass | Gemini | [time IST] | window [key] | completed | read [n] approved, routed [n], already owned [n], waiting [n], conflict [n], no access [n], no capacity [n], unclear [n], not plannable [n] | check: pass / fail`
+      `Planning pass | Gemini | [time IST] | window [key] | completed | read [n] approved, created [n], routed [n], already owned [n], waiting [n], conflict [n], no access [n], no capacity [n], unclear [n], not plannable [n] | check: pass / fail`
       Then one load line per worker: `[label] [count]/5 (active [n], queued [n], blocked [n]), free [n]`. Then one line per item not routed now, with its disposition. Then, for any worker with free capacity left, one line saying why: no runnable work in its role, or the disposition that kept each candidate back.
     - If you have to stop part way (usage limit, lost access, run cut short), write the receipt with `interrupted after [n] routed` in place of `completed`, so the next pass knows to reconcile.
     - The receipt is the record. Write it even when nothing changed. Send no other message about a pass that routed nothing; the Chief of Staff reads the receipt.
