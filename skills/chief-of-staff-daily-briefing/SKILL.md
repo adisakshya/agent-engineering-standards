@@ -4,6 +4,8 @@ description: Chief of Staff only. The 06:15 morning briefing and the window summ
 ---
 # Chief of staff: briefing and window summaries
 
+Version: routing-v6 (GH #32). Load lines use the cap of 5 only while the pinned guide's line `Routing policy:` says `v6`; otherwise use the guide's cap.
+
 Post one top-level message in #agent-shifts-summary at each run. Build it from Todoist only. Agents do not post to Slack.
 
 ## When (IST)
@@ -24,7 +26,8 @@ Ready for your review: [n] (top 3: [link], [link], [link])
 
 Since [last run time]: [n] finished, [n] blocked, [n] started
 
-Agents: Muse working | Claude Code blocked (repo access) | Codex queued | Claude, Gemini, Image Maker idle
+Agents: Muse 3/5 working | Claude Code 2/5 blocked (repo access) | Codex 4/5 queued | Claude, Gemini, Image Maker idle (0/5)
+Free capacity with approved work waiting: [worker and item, or "none"]
 
 Overrides by TARS: [one line each, or "none"]
 Backup routing: [only if you ran the Program Manager's pass]
@@ -41,6 +44,7 @@ The window summary, plus:
 - Gemini's 05:30 planning pass: "done at [time]" or "missed" (and that you ran it as backup).
 
 ## Writing rules
+- Load is `[count]/5`, counted as in `program-manager-planning`. Idle means 0/5. A worker with queued work is not idle.
 - Plain words. Say "approved for AI work", not "intake" or "lane"; "the hourly check ran", not "heartbeat".
 - One fact per line. At most 3 links on a line.
 - Every decision shows its options and your suggestion, so Adi can answer with one letter.

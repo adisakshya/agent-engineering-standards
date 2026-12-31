@@ -25,3 +25,4 @@ Roles without a plan or review job (Researcher, Designer, Builder, Analyst, Code
 - Change a skill in this repo by pull request. A person merges; agents do not.
 - Each tool re-checks this repo on the schedule in the bootstrap line and reinstalls any skill that changed.
 - A change to the roster also changes the roster line in the pinned guide in Todoist.
+- A skill that changes shared policy carries a `Version:` line (for example `routing-v6`). The pinned guide's `Routing policy:` line says which version is live. A new version takes effect only after every affected tool has it installed and Adi changes that line; until then agents follow the guide.

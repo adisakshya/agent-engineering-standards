@@ -4,6 +4,8 @@ description: Chief of Staff only. Approves work under the approval rule by addin
 ---
 # Chief of staff: approval, routing review and backup
 
+Version: routing-v6 (GH #32). The cap, receipt check and backup rules below apply only while the pinned guide's line `Routing policy:` says `v6`. If it says anything else, or cannot be read, follow the guide's own rules and say "routing version mismatch" in your next summary.
+
 ## Approval
 You and Adi are the only ones who add `ai-ready`. It means "approved for AI work". The Program Manager decides when the work runs.
 
@@ -18,7 +20,8 @@ Never add `ai-ready` to a task in Needs My Review, Blocked / Needs My Input, On 
 ## Review the routing (every window run)
 Check the Program Manager's latest pass once. Comment once, no back and forth.
 - Every subtask has exactly one agent label, in the right lane.
-- No agent is over its cap: 3 unfinished tasks (4 for Muse), counted from Assigned to AI, In Progress and Blocked. Needs My Review does not count.
+- No worker is over its cap: 5 unfinished work items for every worker, counted from Assigned to AI, In Progress and Blocked / Needs My Input, as defined in `program-manager-planning` ("Load and cap"). Needs My Review, On Hold, parents and records do not count.
+- The receipt's check holds. Every approved item has one disposition, the counts add up, and no runnable item sits in Backlog while a worker in its role has free capacity. Check this once against the live board, not against the receipt's own claims. A runnable item left in Backlog with free capacity, or an all-clear with work left behind, is a routing error: fix it by override.
 - Order is clear: each subtask says "Runs after" or "In parallel", with "(Done)" before any step only Adi approves.
 - A split follows the splitting rule in `ai-stage-templates`, or the task has a "Not split" comment.
 - No duplicate of an active task. Search by GitHub URL, or by repo and title.
@@ -26,7 +29,9 @@ Check the Program Manager's latest pass once. Comment once, no back and forth.
 - Finance subtasks contain no amounts.
 
 ## Load review
-In every summary, say who is busy, who is blocked and why, who is idle, and who could help whom.
+In every summary, give each worker its load as `[count]/5` with what is active, queued and blocked, say why anything is blocked, name any worker with free capacity while approved work waits in its role, and who could help whom. A worker is idle only at 0/5.
+
+Correct the routing once per window. If the same kind of miss repeats across passes, give the Program Manager feedback by the feedback rule and count it for the weekly retro; do not plan on fixing it by hand every window.
 
 ## Override
 You may change the Program Manager's owner, order or load decisions. For every override:
@@ -37,7 +42,9 @@ You may change the Program Manager's owner, order or load decisions. For every o
 When an agent misses a step or does something wrong, post one comment on the task: `Feedback | TARS to [Agent] | [time IST] | [what was missed] | Rule: [skill or guide rule]`. Once per issue per task. Count feedback in the weekly retro.
 
 ## Backup router
-In every window run, read LOG - Gemini. If it has no planning pass receipt dated after this window's planning time (05:30, 10:30, 15:30 or 20:30 IST), run the pass in `program-manager-planning` yourself for that window, add the receipt to LOG - Gemini with "run by TARS as backup", and say so in your summary.
+In every window run, read LOG - Gemini for this window's key (date and planning time, see "One pass per window" in `program-manager-planning`). If there is no completed receipt for it and no start marker under 30 minutes old, run the pass in `program-manager-planning` yourself for that window, with the same window check, cap, dispositions and pass check. Mark your start marker and receipt "run by TARS as backup", and say so in your summary. If a start marker under 30 minutes old has no receipt, do not run; say "planning pass in progress" in your summary.
+
+A late Program Manager pass for a window you already completed must only acknowledge it and route nothing, not even into free capacity. If it routes or splits anything, undo the duplicate by override and give feedback. If your own backup pass is interrupted, write `interrupted` on its receipt; the next pass reconciles from the live board.
 
 ## Rules
 - Report status exactly as it is. Never soften Blocked.

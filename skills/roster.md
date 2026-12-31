@@ -17,4 +17,6 @@ Maps each role to a tool and its Todoist agent label. To reassign a role, change
 
 To reassign a role, change the row here and the copy in the pinned guide. The skills do not change.
 
-Muse holds two roles (Researcher and Drafter) under one label, so its load cap is 4 (every other agent: 3) and counts both roles. The Program Manager chains research before drafting with `Runs after`, so a post never needs both open at once.
+Every worker has the same load cap: 5 unfinished work items, counted from Assigned to AI, In Progress and Blocked / Needs My Input (see `program-manager-planning`). Muse holds two roles (Researcher and Drafter) under one label; both share its one cap of 5. Claude holds Designer and Analyst, and Gemini holds Program Manager and Content Reviewer, the same way. The Program Manager chains research before drafting with `Runs after`. The Chief of Staff is not a worker and has no queue.
+
+The cap is a ceiling, not a quota. Each worker still runs one task at a time (see `todoist-protocol`).
