@@ -1,0 +1,48 @@
+name: Feature request
+description: Propose a new or changed rule, skill, template or document.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Do not include identifiers, credentials, private URLs, or session or internal-channel links: this repository is public.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What exists today and the problem this solves.
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why this is worth doing, and what goes wrong without it.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: A bounded list of what is included and what is explicitly not.
+      placeholder: |
+        In scope:
+        - ...
+        Out of scope:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: action-items
+    attributes:
+      label: Action items
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: When the issue counts as done.
+    validations:
+      required: true
