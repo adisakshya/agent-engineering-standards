@@ -147,6 +147,8 @@ Whether a tool can take more than one task in one scheduled run depends on the t
 | Gemini (scheduled action or task) | A schedule does not run when the usage limit is hit. Run length and multi-step limits are not documented. Each finished run notifies in the app. | One test planning pass on a board with more than 20 approved cards; check that it pages through all of them. |
 | Muse | Not verified. | Confirm it can run on a schedule, write to Todoist, and take two tasks in a row. |
 
+**Optional Chief of Staff review calls (GH #38).** The calendar cadence is privately configured by the owner. The existing scheduled jobs supply the agenda; do not change their prompts or cadence to create a duplicate digest. The reporting and calendar-holds skills govern preparation, minutes and extra review blocks. An automatic missed-call DM requires a separate validated live/retained call-start signal and durable occurrence-level deduplication; these have not been verified in a scheduled run. Keep it disabled until a real test proves attendance semantics and timing, and the owner explicitly approves a proposed schedule. Calendar entry presence, silence and missing/delayed transcripts are not reliable attendance evidence. A calendar reminder and manual call check-in are the safe fallback.
+
 Completion notices that a scheduler sends on its own after every run (for example a phone notification that the run finished) come from the tool, not from the agent. Turn them off in the tool's notification settings where it allows it. The prompts only control what the agent itself posts.
 
 ## Observer
