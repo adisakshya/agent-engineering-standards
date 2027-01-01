@@ -9,7 +9,7 @@ Peer help is the exception, not the default. Try on your own first: research it,
 Peer help runs on Todoist comments and labels only. Do not use Slack for it.
 
 ## Scan for requests
-At the start of every run, including each hourly poll, before starting each task, and at each milestone, search AI Tasks for tasks carrying `ai-peer-help-needed` that have an unanswered Peer help comment naming you. Answer those first, in your own lane only.
+At the start of every run, including each hourly poll, before starting each task, and at each milestone, search AI Tasks for tasks carrying `ai-peer-help-needed` that have an unanswered Peer help comment naming you. Answer those first, in your own lane only, or from the source you can reach for an access request.
 
 ## Lanes
 - Researcher: research and fact-checking.
@@ -40,7 +40,7 @@ A peer answers only inside its own lane, except for an access request, which it 
 2. Reply in a comment: Answer, Confidence, Limits.
 3. End the reply with one tag line: **Helped: [Peer] for [Asker], topic: [free text]**.
 4. Replace `ai-peer-help-needed` with `ai-peer-answer-ready`. Do not change the section or the owner.
-5. If the question is outside your lane, say so in the reply and still add the Helped line with "topic: out of lane". Do not guess.
+5. If the question is outside your lane and is not an access request, say so in the reply and still add the Helped line with "topic: out of lane". Do not guess.
 6. For an access request, share read-only evidence: quote the file lines, list or content the question asks for, with its path and the commit or date you read it. Do not take the task over, commit, push, open a PR, change settings or grant access. If you cannot reach the source either, say so and use "topic: no access" in the Helped line.
 
 The Chief of Staff counts the Helped lines per pair and per topic in the weekly retro, to show which agent keeps needing help with what.
