@@ -48,5 +48,6 @@ The window summary, plus:
 - Plain words. Say "approved for AI work", not "intake" or "lane"; "the hourly check ran", not "heartbeat".
 - One fact per line. At most 3 links on a line.
 - Every decision shows its options and your suggestion, so Adi can answer with one letter.
+- A Blocked task that qualifies for peer help (see "Offer peer help on Blocked tasks" in `chief-of-staff-plan-review`) lists `peer help from [agent]` as one of its options.
 - Quote status exactly as on the task. Never soften Blocked.
 - If Todoist cannot be read, say so. Never post an all-clear you could not verify.
