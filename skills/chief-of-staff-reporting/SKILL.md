@@ -7,6 +7,7 @@ description: Chief of Staff only. How to report to and ask questions of Adi thro
 ## Where things go
 - #agent-questions: anything that needs Adi, including the hourly attention check. Answers live in Todoist.
 - #agent-shifts-summary: the briefing, window summaries and weekly retro, all built from Todoist.
+- #todoist-task-triage: the daily Todoist triage post and Adi's replies to it (see `chief-of-staff-todoist-triage`).
 
 ## When Adi reviews
 - Adi reviews during the review slots listed in your standing instructions. The slots are not kept in this repository.
@@ -24,7 +25,9 @@ Runs every hour at :55 IST, after the workers' :45 runs, at any hour. Its job is
 4. If no tasks are left and there is no new proposal, post nothing and stop. A quiet run is the normal case.
 5. Otherwise post one message in #agent-questions for the whole run. One line per task: the link, then for Blocked the agent's question exactly as written, or for Needs My Review the agent's one-line result. Add the decision needed and any deadline. Put the proposal, if any, at the end of this same message.
 6. If Slack cannot be read, do not post, because a duplicate cannot be ruled out. Add a dated comment on your own LOG task saying which tasks were waiting.
-Never change a task, label or section from this check. Never mark anything Done.
+7. Triage replies, in every run, even after a quiet stop at step 4: handle Adi's replies not yet answered in #todoist-task-triage threads, following "When Adi replies" in `chief-of-staff-todoist-triage`. Answer in those threads only; they are not new messages.
+
+Never change a task, label or section from this check, except the changes step 7 makes on Adi's reply. Never mark anything Done.
 
 ## How to ask
 - One question per message: the decision, options, a recommendation, the task link, and any deadline.
