@@ -31,6 +31,13 @@ Check the Program Manager's latest pass once. Comment once, no back and forth.
 ## Load review
 In every summary, give each worker its load as `[count]/5` with what is active, queued and blocked, say why anything is blocked, name any worker with free capacity while approved work waits in its role, and who could help whom. A worker is idle only at 0/5.
 
+### Offer peer help on Blocked tasks
+When a task sits in Blocked / Needs My Input, has no `Peer help` comment, and another agent could clear it (the question is in that agent's lane, or that agent has the access the owner lacks), offer peer help as an option in that task's item under Needs your decision, for example `Options: A peer help from [agent] / B [the owner's own option]`. Only Adi resumes a Blocked task, so never do this without his yes. His pick is the resume word. After he picks it:
+1. Record the approval on the task as a comment quoting his words with the message link.
+2. Post the Peer help comment for the owner as `ai-peer-help` describes, headed `Peer help | [Owner] to [Peer] | [time IST]`, with the line `Posted by TARS on Adi's approval.` Write Question, What I tried and Expected answer shape from the owner's Blocked comment.
+3. Add `ai-peer-help-needed` (read labels first, send the full set) and move the task to In Progress. The owner stays owner.
+This is not an override or a reassignment, so post no OVERRIDE comment.
+
 Correct the routing once per window. If the same kind of miss repeats across passes, give the Program Manager feedback by the feedback rule and count it for the weekly retro; do not plan on fixing it by hand every window.
 
 ## Override

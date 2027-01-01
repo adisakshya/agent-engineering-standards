@@ -83,7 +83,7 @@ LOG - [Agent] tasks live in the 📌 System & Logs section, together with the pi
 - Count a failure only when the task itself caused it. Two such failed runs on the same task: move it to Blocked / Needs My Input with the error in a comment.
 - A transient error (tool outage, network error, rate-limit blip) does not count. Retry at the next hourly run.
 - Usage limit hit: move the task to Blocked / Needs My Input as "hit usage limit" and stop the run. Do not retry, and do not start other tasks in this run. The rest of your queue stays where it is.
-- Missing access or expired login: move that task to Blocked / Needs My Input with one comment naming the access. Go on with other tasks that do not need that access. If every remaining task needs it, stop the run.
+- Missing access or expired login: if read-only evidence from another agent that can reach the source would let you go on, ask that agent for peer help first (see `ai-peer-help`) and leave the task In Progress. Otherwise, or once that round ends without settling it, move the task to Blocked / Needs My Input with one comment naming the access. Go on with other tasks that do not need that access. If every remaining task needs it, stop the run.
 - A task in Blocked / Needs My Input waits for Adi's answer. Never retry it, in this run or a later one, until he answers.
 
 ## Slack

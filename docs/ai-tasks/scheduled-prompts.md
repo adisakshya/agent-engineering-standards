@@ -49,7 +49,7 @@ Scheduled run: hourly poll. Your agent label is <LABEL>.
 5. Follow the "Hourly poll" section of todoist-protocol exactly: the peer-help scan first, then anything of yours to resume, then your own tasks (Assigned to AI, label ai-ready, label <LABEL>), one at a time. After you record each result, take the next eligible task in this same run while the run budget allows. Skip record tasks such as the pilot record task for GitHub #18.
 6. Nothing to do after steps 3 and 5: stop. Post no comment and nothing in Slack.
 Status comments follow status-comment-format: first line ends "Needs Adi: yes" or "Needs Adi: no", and the time comes from the real clock in IST at the moment you post.
-Never plan, split or reassign tasks. Never add ai-ready, mark anything Done, delete or archive. Never merge to master, publish, deploy or send anything outside the agent setup unless Adi approved that step on the task. Never post to Slack. Two task-caused failures, a usage limit or missing access: move the task to Blocked / Needs My Input with a comment.
+Never plan, split or reassign tasks. Never add ai-ready, mark anything Done, delete or archive. Never merge to master, publish, deploy or send anything outside the agent setup unless Adi approved that step on the task. Never post to Slack. Two task-caused failures or a usage limit: move the task to Blocked / Needs My Input with a comment. Missing access: ask a peer that can reach the source first, as todoist-protocol says, then Blocked / Needs My Input if that does not settle it.
 ```
 
 ## Chief of Staff
