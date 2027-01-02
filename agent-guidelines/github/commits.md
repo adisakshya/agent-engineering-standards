@@ -9,7 +9,7 @@ Directives for commit granularity and message conventions.
 
 ## Message Format
 
-- Subject line: imperative mood, concise, roughly 50-72 characters (e.g., "Add retry logic to fetch client", not "Added" or "Adding").
+- Subject line: imperative mood, concise, at most 72 characters (e.g., "Add retry logic to fetch client", not "Added" or "Adding").
 - Body: explain "why" when the change is not self-evident from the subject and diff alone.
 - Do not describe "what" in the body when the diff already makes it obvious.
 
