@@ -7,6 +7,7 @@ Core behavioural guardrails for how an agent operates in any repository.
 - Read existing files, patterns, and conventions in the affected area before changing anything.
 - Understand the surrounding code (naming, structure, idioms, existing abstractions) before acting.
 - Do not assume a pattern exists — verify it by reading the code.
+- Before implementing an issue or resuming interrupted work, check whether it already exists elsewhere. See `existing-work-reconciliation.md`.
 
 ## Plan Proportional to Complexity
 

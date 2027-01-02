@@ -23,6 +23,7 @@ agent-engineering-standards/
 ├── LICENSE
 ├── agent-guidelines/
 │   ├── agent-conduct.md
+│   ├── existing-work-reconciliation.md
 │   ├── scope-and-minimalism.md
 │   ├── engineering-quality.md
 │   ├── documentation.md
