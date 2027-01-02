@@ -1,0 +1,52 @@
+name: Bug report
+description: Report something that is wrong or inconsistent in the guidelines, skills or templates.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Do not include identifiers, credentials, private URLs, or session or internal-channel links: this repository is public.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Where the problem is (file, rule or skill) and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Numbered steps that show the problem, so another person can see it too.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: action-items
+    attributes:
+      label: Action items
+      description: What needs to change to fix it.
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: When the issue counts as fixed, or the test plan for the fix.
+    validations:
+      required: true
